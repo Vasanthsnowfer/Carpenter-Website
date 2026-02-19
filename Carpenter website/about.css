@@ -1,0 +1,125 @@
+*{
+        margin: 0;
+        padding: 0;
+       }
+       body{
+        font-family: Arial, Helvetica, sans-serif;
+        line-height: 1.6;
+        color: azure;
+       }
+       .navbar{
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 20px 50px;
+            background-color:burlywood;
+            color:black;
+        }
+        .logo{
+            font-weight: bold;
+            letter-spacing: 1px;
+        }
+        .link{
+            display: flex;
+            list-style-type:none ;
+        }
+        .link li{
+            margin-left: 25px;
+        }
+        .link a{
+            text-decoration: none;
+            color:black;
+            font-size: 14px;
+            font-weight: bold;
+            transition: color 0.3s;
+        }
+        .link a:hover{
+            color: red;
+        }
+       .about{
+        margin-top: 200px;
+       }
+       .content{
+        display: flex;
+        align-items: center;
+        max-width: 1100px;
+        margin: 50px auto ;
+        padding: 20px;
+        gap: 40px;
+       }
+       .box{
+        flex: 1;
+       }
+       .heading{
+        display: inline-block;
+        color: skyblue;
+        font-weight: bold;
+        font-size: 14px;
+        padding: 5px 10px;
+        border: 2px solid skyblue;
+        position: relative;
+        margin-bottom: 15px;
+       }
+       .heading::before,.subheading::after{
+        content: '';
+        position: absolute;
+        background-color: white;
+       }
+       h2{
+        font-size: 32px;
+        margin-bottom: 20px;
+        color: black;
+       }
+       p{
+        margin-bottom: 20px;
+        color: black;
+       }
+       .image-box{
+        flex: 1;
+       }
+       .image-box img{
+        width: 100%;
+        height: auto;
+        display: block;
+        box-shadow: 0 10px 30px;
+       }
+       .bun{
+        height: 30px;
+        width: 120px;
+        font-size: 14px;
+        font-weight: bold;
+        background-color: aliceblue;
+        color: black;
+        position: relative;
+        margin-left: 850px;
+        margin-top: 50px;
+       }
+       .bun:hover{
+        background-color: red;
+       }
+        @media screen and (max-width:768px) {
+            .navbar{
+                flex-direction: column;
+                padding: 20px;
+            }
+            .link{
+                margin-top: 20px;
+                flex-wrap: wrap;
+                justify-content: center;
+            }
+            .link li{
+                margin: 5px 10px;
+            }
+            .hero h1{
+                font-size: 2rem;
+            }
+            .buttons{
+                flex-direction: column;
+                align-items: center;
+            }
+            .bun{
+                width: 100%;
+                max-width: 250px;
+            }
+            
+        }

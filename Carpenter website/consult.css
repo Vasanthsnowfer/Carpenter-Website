@@ -1,0 +1,120 @@
+ *{
+            margin: 0;
+            padding: 0;
+        }
+        section{
+            margin-top: 250px;
+            font-family: Arial, Helvetica, sans-serif;
+        }
+        body{
+            background: url(consultbg.jpg);
+            background-size: cover;
+        }
+        .navbar{
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 20px 50px;
+            background-color:burlywood;
+            color:black;
+        }
+        .logo{
+            font-weight: bold;
+            letter-spacing: 1px;
+        }
+        .link{
+            display: flex;
+            list-style-type:none ;
+        }
+        .link li{
+            margin-left: 25px;
+        }
+        .link a{
+            text-decoration: none;
+            color:black;
+            font-size: 14px;
+            font-weight: bold;
+            transition: color 0.3s;
+        }
+        .link a:hover{
+            color: red;
+        }
+        .feature{
+            display: flex;
+            flex-wrap:wrap ;
+            width: 100%;
+            min-height: 400px;
+        }
+        .card{
+            flex: 1;
+            min-width: 300px;
+            padding: 60px 40px;
+            display: flex;
+            flex-direction: column;
+        }
+        .quality{
+            background-color: black;
+            color: white;
+        }
+        .transparency{
+            background-color: midnightblue;
+            color: white;
+        }
+        .cleanliness{
+            background-color: grey;
+            color: black;
+        }
+        .number{
+            display: block;
+            font-size: 1.5rem;
+            font-weight: bold;
+            margin-bottom: 5px;
+        }
+        h2{
+            font-size: 2rem;
+            margin-top: 0;
+            margin-bottom: 25px;
+        }
+        p{
+            line-height: 1.6;
+            font-size: 1.05rem;
+            max-width: 320px;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+        .back{
+            position: absolute;
+            top: 100px;
+            margin-left: 120px;
+        }
+        .but1{
+            background-color:black;
+            color: aliceblue;
+            width: 90px;
+            height: 30px;
+        }
+         @media screen and (max-width:768px) {
+            .navbar{
+                flex-direction: column;
+                padding: 20px;
+            }
+            .link{
+                margin-top: 20px;
+                flex-wrap: wrap;
+                justify-content: center;
+            }
+            .link li{
+                margin: 5px 10px;
+            }
+            .hero h1{
+                font-size: 2rem;
+            }
+            .buttons{
+                flex-direction: column;
+                align-items: center;
+            }
+            .btn{
+                width: 100%;
+                max-width: 250px;
+            }
+            
+        }
